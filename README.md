@@ -13,5 +13,5 @@ git clone git@github.com:Mint-System/Odoo-Apps-Account-Financial-Reporting.git .
 ## Available modules
 
 | Module | Summary |
-| ------ | ------- |
-|        |         |
+| --- | --- |
+| [account_sale_timesheet_report](account_sale_timesheet_report) |         Timesheet report for invoicing. |
